@@ -27,7 +27,7 @@ Keep everything in a folder named `first-leads` in the user's working folder:
 | the leads log | Every comment, message and proposal sent, and what happened | daily-leads, follow-ups |
 | the progress file | Current stage, today's counts, notes from weekly reviews | all skills |
 
-The leads log columns: `date,channel,place,post,what_they_asked,what_we_sent,status,next_step_date,notes`.
+The leads log columns: `date,channel,place,post,what_they_asked,what_we_sent,status,next_step_date,notes`. An older log may have a longer name for the post column; treat it the same, and keep the user's header as it is.
 The log never stores names, emails, phone numbers or other personal details. Where the post, job or conversation is (copied from the browser bar) is enough to find the person again on the platform.
 Status values: `drafted`, `sent`, `replied`, `conversation`, `meeting`, `client`, `no_reply`, `not_a_fit`.
 
