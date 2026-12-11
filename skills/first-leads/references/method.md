@@ -23,7 +23,7 @@ Look for posts and jobs where a person describes a problem the user solves. They
 ## Score
 
 Score each candidate 1–5 and show only 4s and 5s:
-- **Fit:** is this the user's kind of problem and the user's kind of client (from `profile.md`)?
+- **Fit:** is this the user's kind of problem and the user's kind of client (from the profile file)?
 - **Intent:** is the person asking for help now, or just sharing an opinion?
 - **Freshness:** posted recently enough that a reply still matters?
 - **Room:** is there still space to add something useful, or have 30 people already said it?
@@ -33,20 +33,20 @@ It is better to miss a few good posts than to spend the user's time on bad match
 
 ### Two kinds of posts
 - **A help question:** someone describes a problem or asks for advice. Reply in the thread with real help. No private message unless they start one.
-- **A supplier request:** someone says they need a provider ("I need a video editor…", "looking for someone who can…"). This is an invitation. Reply briefly in the thread and send a tailored private message with the most relevant proof and the portfolio link, unless the post or the group says comments only. Speed matters most here.
+- **A supplier request:** someone says they need a provider ("I need a video editor…", "looking for someone who can…"). This is an invitation. Reply briefly in the thread and send a tailored private message with the most relevant proof and where to see the portfolio, unless the post or the group says comments only. Speed matters most here.
 
 ## Draft
 
 A good reply:
 - Answers the person's actual question first, with something they can use today.
 - Is specific to their situation (their industry, their words), not generic.
-- Sounds like the user: use the examples and the "never write" list in `profile.md`.
+- Sounds like the user: use the examples and the "never write" list in the profile file.
 - Is short: 3–6 lines. No buzzwords, no "As an expert…", no self-praise.
 - Leaves a door open, without pushing: an offer of something concrete ("If it helps, I can send you a template for that follow-up message") or a real question about their situation.
 
 A bad reply:
 - Talks about the user instead of the person ("I help businesses like yours…").
-- Is a pitch, a link dump, or "DM me".
+- Is a pitch, a pile of outside pages, or "DM me".
 - Could be pasted under any post.
 - Repeats what others already wrote in the thread. If someone already gave good advice, build on it ("Adding to what X said…").
 
@@ -74,7 +74,7 @@ The user reads, changes what does not sound like them, and sends. Reasons this s
 
 ## Log
 
-Every sent item goes into `leads-log.csv` the same day. Without the log there is no learning, only a feeling.
+Every sent item goes into the leads log the same day. Without the log there is no learning, only a feeling.
 
 ## Learn
 

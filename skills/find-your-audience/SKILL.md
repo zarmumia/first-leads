@@ -5,9 +5,9 @@ description: Second stage of First Leads. Use when the user says "where are my c
 
 # Finding where your clients are
 
-Use `first-leads/profile.md` to find the places where the user's ideal clients ask for help, and write `first-leads/channels.md`.
+Use the profile file to find the places where the user's ideal clients ask for help, and write the channels file.
 
-Read `${CLAUDE_PLUGIN_ROOT}/skills/first-leads/references/platform-rules.md` first.
+Read the platform-rules reference of the first-leads skill first.
 
 ## Steps
 
@@ -17,22 +17,22 @@ Read `${CLAUDE_PLUGIN_ROOT}/skills/first-leads/references/platform-rules.md` fir
    - **Facebook groups:** with the user's browser, search Facebook groups by the client's world (industry, role, city, stage), not by the user's service. Prefer active groups (posts in the last day) where members ask questions, over groups full of ads.
    - **LinkedIn:** build 3–5 content searches (posts) from the pain language and trigger moment, for example people posting about the problem, hiring for the role the user replaces, or asking for recommendations.
    - **Upwork** (only if the user offers remote work that fits): build 3–5 job searches from the offer and pain language. Note the user's minimum client standards (see the Upwork section in daily-leads).
-   - **Forums and communities:** subreddits, professional forums, Slack/Discord communities the profile points to.
+   - **Forums and communities:** subreddits, professional forums, Slack or Discord communities the profile points to.
 
-3. **Check each place** before proposing it: activity level, whether members ask for help, and the rules (self-promotion, links, DMs). Skip places whose rules forbid the kind of replies this method uses.
+3. **Check each place** before proposing it: activity level, whether members ask for help, and the rules (self-promotion, outside pages, DMs). Skip places whose rules forbid the kind of replies this method uses.
 
 4. **Propose a short list.** Start small: 3–5 places in total is better than 20, but spread across **at least two different channels** (for example Facebook groups plus LinkedIn, or a forum plus Upwork), so the user never depends on a single platform. For each, show the name, why it fits, how active it is, and its key rules. Let the user choose.
 
 5. **Joining.** If the user needs to join a group, tell them to do it themselves. Never answer group entry questions or accept terms on their behalf.
 
-## Write channels.md
+## Write the channels file
 
 ```markdown
 # Channels
 Updated: <date>
 
 ## Facebook groups
-| Group | Link | Why it fits | Activity | Rules to remember | Rules read on |
+| Group | Where it is | Why it fits | Activity | Rules to remember | Rules read on |
 
 ## LinkedIn searches
 | Search | What it finds |
@@ -40,11 +40,11 @@ Updated: <date>
 ## Upwork searches
 | Search | Filters |
 
-## Forums / communities
-| Place | Link | Rules |
+## Forums or communities
+| Place | Where it is | Rules |
 
 ## Parked (try later)
 ...
 ```
 
-Update `progress.md` (stage 2 done). Tell the user the next step: making sure their profiles are ready for the people who will check them (get-ready skill), then the daily routine of about 15–20 minutes a day.
+Update the progress file (stage 2 done). Tell the user the next step: making sure their profiles are ready for the people who will check them (get-ready skill), then the daily routine of about 15–20 minutes a day.

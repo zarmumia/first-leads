@@ -5,9 +5,9 @@ description: First stage of First Leads. Use when the user says "set up my profi
 
 # Getting to know you (onboarding interview)
 
-Interview the user and write `first-leads/profile.md`. This profile is the specification for everything else: what to search for, how to score posts, and how drafts should sound.
+Interview the user and write the profile file. This profile is the specification for everything else: what to search for, how to score posts, and how drafts should sound.
 
-Read `${CLAUDE_PLUGIN_ROOT}/skills/first-leads/references/method.md` first.
+Read the method reference of the first-leads skill first.
 
 ## How to run the interview
 
@@ -21,8 +21,8 @@ Read `${CLAUDE_PLUGIN_ROOT}/skills/first-leads/references/method.md` first.
 
 **0. What are you looking for?** (ask first; it shapes every other question)
 - Do you offer a service, or are you building a product?
-- What do you need most right now: **clients**, **case-study / pilot partners**, **collaborations / partnerships**, or **early users and feedback**? More than one is fine; which comes first?
-Read `${CLAUDE_PLUGIN_ROOT}/skills/first-leads/references/goals.md` and adapt the wording of the next sections to the goal (for example "ideal client" becomes "ideal pilot partner" or "ideal partner").
+- What do you need most right now: **clients**, **case-study or pilot partners**, **collaborations or partnerships**, or **early users and feedback**? More than one is fine; which comes first?
+Read the goals reference of the first-leads skill and adapt the wording of the next sections to the goal (for example "ideal client" becomes "ideal pilot partner" or "ideal partner").
 
 **1. The business**
 - What do you sell, in one sentence?
@@ -58,17 +58,17 @@ If the user wants fully automatic sending, explain why it is not offered and sto
 
 ## Write the profile
 
-Create the `first-leads` folder if needed and write `profile.md`:
+Create the `first-leads` folder if needed and write the profile file:
 
 ```markdown
 # Profile — <business name>
 Updated: <date>
 
 ## Goal
-<service|product> | Looking for: <clients / pilot partners / partnerships / early users>, first: <one>
+<service|product> | Looking for: <clients or pilot partners or partnerships or early users>, first: <one>
 
 ## Offer
-<one sentence> | Typical deal: <amount> | Capacity: <clients/month>
+<one sentence> | Typical deal: <amount> | Capacity: <clients a month>
 
 ## Ideal client
 <who, decision maker, payer, trigger moment>
@@ -77,7 +77,7 @@ Updated: <date>
 - "<real phrase>"
 - ...
 
-## What they tried before / common objections
+## What they tried before or common objections
 ...
 
 ## Where they are (known so far)
@@ -88,15 +88,15 @@ Examples: ...
 Never write: ...
 
 ## Time and goal
-<minutes/day> | Success now = <reply / conversation / meeting>
+<minutes a day> | Success now = <reply or conversation or meeting>
 
 ## Search signals
 <5-10 situations and phrases to look for, derived from the pain language and trigger moment>
 
 ## Not a fit
-<kinds of posts/people to skip>
+<kinds of posts or people to skip>
 ```
 
 Derive "Search signals" and "Not a fit" from the answers, show them to the user, and ask them to confirm or change them.
 
-Then update `progress.md` (stage 1 done) and tell the user the next step: finding where their clients are.
+Then update the progress file (stage 1 done) and tell the user the next step: finding where their clients are.

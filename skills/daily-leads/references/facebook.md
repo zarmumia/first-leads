@@ -1,7 +1,7 @@
 # Facebook groups guide
 
 ## Scanning
-- Open each group from `channels.md` sorted by new posts (Sort → New posts).
+- Open each group from the channels file sorted by new posts (Sort → New posts).
 - Read posts from roughly the last 24 hours. Older posts are rarely worth a reply.
 - Open "See more" to read the full post before scoring; the real question is often at the end, and authors sometimes update the post.
 - Read the existing comments. If someone already gave the advice you would give, either build on it ("Adding to what X said…") or skip.
@@ -23,7 +23,7 @@
 - Give one real, usable piece of value in the comment itself: an insight, a practical step, or a good question.
 - 2–5 lines, written like a person in the group, not like a company.
 - End with an open door (a concrete offer or a question), never "DM me".
-- No links unless the group allows them and the person asked; at most one link per session.
+- Share no outside page unless the group allows it and the person asked; at most one per session.
 - Vary the wording: never reuse the same opening twice in a session.
 - Never open members' profiles or collect personal details.
 
@@ -37,8 +37,8 @@ When someone asks for a supplier ("I need a video editor for…", "looking for s
   2. A private message, tailored to the request:
      - One line showing you read their request (their project, their deadline, their style).
      - The one or two most relevant samples from the profile's proof, not everything.
-     - The link to the portfolio or landing page.
-     - One question or next step ("When is a good time for a 10-minute call?" / "What's the deadline?").
+     - Where to see the portfolio or landing page.
+     - One question or next step ("When is a good time for a 10-minute call?" or "What's the deadline?").
      - 4–6 lines in total.
 - **Answer what they asked for.** If they asked for rates, availability or specific experience, include it honestly.
 - The user sends both. Log one row with `place=<group>` and `notes=supplier request; comment+DM`.
@@ -67,4 +67,4 @@ What the owner changed before sending: shorter, more personal, one emoji, merged
 - After placing it, tell the user to read it and send it.
 
 ## Logging
-`channel=facebook`, `place=<group name>`, link to the post, a short summary of what they asked (no names), the sent text.
+`channel=facebook`, `place=<group name>`, where the post is (copied from the browser bar), a short summary of what they asked (no names), the sent text.

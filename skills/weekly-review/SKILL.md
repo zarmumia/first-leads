@@ -5,7 +5,7 @@ description: Weekly learning step of First Leads. Use when the user says "weekly
 
 # Weekly review
 
-Turn the lead log into decisions. Read `first-leads/leads-log.csv`, `first-leads/profile.md`, `first-leads/channels.md` and `first-leads/progress.md`.
+Turn the lead log into decisions. Read the leads log, the profile file, the channels file and the progress file.
 
 ## Steps
 
@@ -14,17 +14,17 @@ Turn the lead log into decisions. Read `first-leads/leads-log.csv`, `first-leads
    - Sent per channel and per place.
    - Replies, conversations, meetings, clients per channel and per place.
    - The main number: **conversations per 10 sent**, per place.
-   - The success number for each goal in the profile, separately (see `${CLAUDE_PLUGIN_ROOT}/skills/first-leads/references/goals.md`), using the `goal=` tag in the log's notes.
+   - The success number for each goal in the profile, separately (see the goals reference of the first-leads skill), using the `goal=` tag in the log's notes.
    - Follow-ups due that were missed.
 3. **Show it simply:** a short table per place, then three to five plain-language findings, for example "Group X: 8 comments, 3 conversations — your best place. Group Y: 7 comments, nothing — drop it or try a different kind of post."
 4. **Look at the wording:** which drafts got replies, and what they have in common (a concrete offer? a question? shorter?). Which edits the user keeps making.
-5. **Check the rules are fresh.** List places in `channels.md` whose rules were read more than 30 days ago, and re-read them with the user. Once a month, offer to open each platform's official rules page together and note anything that changed (see "Rules change" in the platform rules).
+5. **Check the rules are fresh.** List places in the channels file whose rules were read more than 30 days ago, and re-read them with the user. Once a month, offer to open each platform's official rules page together and note anything that changed (see "Rules change" in the platform rules).
 6. **Check the spread.** If more than about 80% of conversations come from one channel, say so: it works, but it is a single point of failure. Suggest keeping a second channel alive, even at low volume.
 7. **Recommend for next week** (at most three changes):
    - Places to keep, add, or drop (drop after two weeks with no conversations).
    - Search signals to sharpen in the profile.
    - A voice or structure change based on what got replies.
-8. **Update with the user's approval:** `channels.md`, the "Search signals" and "Voice" sections of `profile.md`, and a dated summary in `progress.md`.
+8. **Update with the user's approval:** the channels file, the "Search signals" and "Voice" sections of the profile file, and a dated summary in the progress file.
 
 ## Be honest
 

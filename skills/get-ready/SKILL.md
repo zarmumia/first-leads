@@ -7,13 +7,13 @@ description: Readiness stage of First Leads, before the daily routine. Use when 
 
 When a comment or proposal works, the next thing the person does is open the user's profile. If it is empty or unclear, the lead is lost silently. This stage makes sure the user is ready before the daily routine starts.
 
-Read `first-leads/profile.md` and `first-leads/channels.md` first. As in every stage, the user makes every change on their own accounts; you check and draft.
+Read the profile file and the channels file first. As in every stage, the user makes every change on their own accounts; you check and draft.
 
 ## 1. The ten-second check
 
-With the user's browser, open their public profiles on the channels in `channels.md` (Facebook profile and/or page, LinkedIn, Upwork). For each, answer from a stranger's point of view:
+With the user's browser, open their public profiles on the channels in the channels file (Facebook profile or page, LinkedIn, Upwork). For each, answer from a stranger's point of view:
 - Is it clear within ten seconds what they do, and for whom?
-- Is there proof (work, example, before/after, testimonial)?
+- Is there proof (work, example, before and after, testimonial)?
 - Is there one clear way to make contact, allowed by the platform?
 
 Report in a short table: channel, what works, what is missing.
@@ -29,14 +29,14 @@ The user edits and updates the profiles themselves.
 
 ## 3. Proof: at least one, ideally three
 
-Match the proof to the goal in the profile (see `${CLAUDE_PLUGIN_ROOT}/skills/first-leads/references/goals.md`): work and testimonials for clients; a demo and a clear pilot offer for pilot partners and early users; a partner one-pager for collaborations. The rest of this section is written for clients; adapt it the same way.
+Match the proof to the goal in the profile (see the goals reference of the first-leads skill): work and testimonials for clients; a demo and a clear pilot offer for pilot partners and early users; a partner one-pager for collaborations. The rest of this section is written for clients; adapt it the same way.
 
 Every young business needs something to show. Aim for **at least one piece of proof before the daily routine starts, and three as the goal**.
 
 Proof can be:
 - A real piece of work, with the client's permission.
 - An example or demo made specifically to show what the user can do.
-- A before/after.
+- A before and after.
 - A testimonial: a few sentences from a client, in their words, with their name if they agree.
 
 **If the user has nothing**, help them build it:
@@ -48,16 +48,16 @@ Proof can be:
   - Treat it like paid work: clear start, clear end, a short summary of results.
 - Draft the message the user sends to offer the volunteer work: short, specific about what they will do and what they ask in return. The user sends it.
 
-## 4. One link that holds it all: a simple landing page
+## 4. One page that holds it all: a simple landing page
 
 Build the user a one-page landing page from what you already have (the profile and the proof). It is also part of spreading the risk: if a platform account is lost, the page and the people who reached the user through it stay.
 
 **Structure (one page, nothing more):**
 1. Who I help and with what, in the clients' own words (one line, big).
 2. The problem they come with, and how the user solves it (3–4 short lines).
-3. Proof: the 1–3 pieces from step 3 (samples, before/after, testimonials).
+3. Proof: the 1–3 pieces from step 3 (samples, before and after, testimonials).
 4. How it works with the user (2–4 simple steps).
-5. One way to get in touch: a form, WhatsApp click-to-chat link (`https://wa.me/<number>`), or email. One, not five.
+5. One way to get in touch: a form, a WhatsApp click-to-chat, or email. One, not five.
 
 **Rules:**
 - The goal: someone arriving from a comment understands in ten seconds and knows how to reach out. Cut everything else.
@@ -68,14 +68,14 @@ Build the user a one-page landing page from what you already have (the profile a
 **Build:** create a single self-contained HTML file (inline CSS, no external dependencies, readable on mobile) in the `first-leads` folder, and show it to the user. Iterate on wording with them.
 
 **Publish:** guide the user step by step to put it online for free; the user does every click and sign-up:
-- GitHub Pages (a free account; upload the file as `index.html` in a public repository, then enable Pages in Settings), or
+- GitHub Pages (a free account; upload the file as the landing page file in a public repository, then enable Pages in Settings), or
 - Google Sites (paste the text and images into a one-page site), or
 - a page builder the user already has.
 
 If they own a domain, explain how to connect it, or point them to their provider's help page.
 
-**Where to use the link:** in the Facebook profile/page, LinkedIn Featured and contact info, and in comments only where the group rules allow links and the person asked. **Not on Upwork before a contract** (platform rule: no external contact details); there, use the Upwork portfolio instead.
+**Where to share the page:** in the Facebook profile or page, LinkedIn Featured and contact info, and in comments only where the group rules allow it and the person asked. **Not on Upwork before a contract** (platform rule: no external contact details); there, use the Upwork portfolio instead.
 
 ## Finish
 
-Record in `progress.md`: readiness check done, proof count (x of 3), what is still missing. The daily routine can start with one piece of proof; keep working toward three in parallel, and remind the user in weekly reviews until there are three.
+Record in the progress file: readiness check done, proof count (x of 3), what is still missing. The daily routine can start with one piece of proof; keep working toward three in parallel, and remind the user in weekly reviews until there are three.

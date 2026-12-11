@@ -1,7 +1,7 @@
 # Upwork guide
 
 ## Scanning
-- Run the job searches from `channels.md`, sorted by most recent, with "payment verified" on.
+- Run the job searches from the channels file, sorted by most recent, with "payment verified" on.
 - Only fresh jobs: posted in the last day or two.
 
 ## First screen (the default standards; let the user adjust them in the profile)
@@ -15,9 +15,9 @@
 These are a first screen only. A job that is an especially strong fit can be shown even if it misses one numeric point (age, rating, spend, competition); say which point and why. Never relax a red flag.
 
 ## Red flags: always skip
-- Many jobs and hires with a tiny total spend (for example 100+ jobs, 90+ hires, under $1,000 spent). That is a free-labor or rating-farming account.
-- $5–$10 budgets for real work (a full website, a campaign, an app).
-- Jobs across unrelated fields from the same client (a spa website, a music teaser, a book illustration…).
+- Many jobs and hires with a tiny total spend (for example 100+ jobs, 90+ hires, under 1,000 dollars spent). That is a free-labor or rating-farming account.
+- Budgets of 5 to 10 dollars for real work (a full site, a campaign, an app).
+- Jobs across unrelated fields from the same client (a spa site, a music teaser, a book illustration…).
 - All-5.0 reviews on tiny jobs.
 - Anything that asks to install apps on a phone, use a SIM, or move money.
 - Payment method not verified.
@@ -27,11 +27,11 @@ A good client does not make a job worth doing. Prefer substantive work in the us
 
 ## How to show a job
 ```
-<title> — <link>
+<title> — <where the job is>
 Posted: <when> · Client: <rating> (<reviews>), spent <amount>, <country>
 Proposals: <n> · Interviewing: <n> · Connects: <cost>
 Why it fits: <one line>
-To check: <risks / gaps, honestly>
+To check: <risks or gaps, honestly>
 From past reviews: <one line>
 Misses: <filter, if any>
 ```
@@ -41,7 +41,7 @@ Show at most 3. Zero is a valid result: then say so, and name the closest miss a
 - A great description does not outweigh three warning signs together (excluded location + new unverified account + rate far below the level).
 - A strong client with a long line is still a long line (20–50 proposals, 9 already interviewing).
 - A good client does not make a job worth doing (a one-call settings change for an excellent client).
-- Showing a strong-fit job with a weak client is right; deciding is the user's. The agent shows, the user decides.
+- Showing a strong-fit job with a weak client is right; deciding is the user's. Claude shows, the user decides.
 
 Log every job opened, with `shown` or `skipped` and a short reason, so the user can see later which searches bring jobs worth applying to.
 
@@ -53,7 +53,7 @@ Log every job opened, with `shown` or `skipped` and a short reason, so the user 
 - Personal, natural tone; short.
 
 ## Never
-- No email, phone, WhatsApp, external links for contact, or off-platform meeting links before a contract.
+- No email, phone, WhatsApp, outside pages for contact, or off-platform meeting invitations before a contract.
 - No suggestion to pay outside Upwork.
 - No invented experience, reviews or results.
 
@@ -61,4 +61,4 @@ Log every job opened, with `shown` or `skipped` and a short reason, so the user 
 - The user submits the proposal on Upwork. Never click Submit or Apply, and never spend Connects for the user.
 
 ## Logging
-`channel=upwork`, `place=<job title>`, job link, client (country, rating, spent), what they need, a short note of the proposal.
+`channel=upwork`, `place=<job title>`, where the job is, client (country, rating, spent), what they need, a short note of the proposal.
