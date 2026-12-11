@@ -34,23 +34,21 @@ When someone asks for a supplier ("I need a video editor for…", "looking for s
 - **Check:** the post or the group rules do not say "comments only" or forbid private messages. If they do, comment only.
 - **Draft two things:**
   1. A short comment in the thread: "Sent you a private message 🙂" or one line that answers their main requirement. Visible, not salesy.
-  2. A private message, tailored to the request:
-     - One line showing you read their request (their project, their deadline, their style).
-     - The one or two most relevant samples from the profile's proof, not everything.
-     - Where to see the portfolio or landing page.
-     - One question or next step ("When is a good time for a 10-minute call?" or "What's the deadline?").
-     - 4–6 lines in total.
+  2. A private message, tailored to the request, with:
+   - One line showing you read their request (their project, their deadline, their style).
+   - The one or two most relevant samples from the profile's proof, not everything.
+   - Where to see the portfolio or landing page.
+   - One question or next step ("When is a good time for a 10-minute call?" or "What's the deadline?").
+   - 4–6 lines in total.
 - **Answer what they asked for.** If they asked for rates, availability or specific experience, include it honestly.
 - The user sends both. Log one row with `place=<group>` and `notes=supplier request; comment+DM`.
 
 ## How to show a pick
-```
-Group: <group name>
-Post in short: <one line>
-Score: <score> — <one line why>
-Draft:
-<the comment>
-```
+Show each pick with these fields, in this order, each on its own line:
+- Group: the group's name
+- Post in short: one line
+- Score: the score, then one line on why
+- Draft: the comment, starting on the next line
 
 ## Example (fictional)
 Post: owner of a 6-person accounting office; clients send documents by WhatsApp, email and paper, and every April the team spends days chasing missing files. Asks for a simple tool.

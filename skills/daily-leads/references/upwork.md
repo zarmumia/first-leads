@@ -26,15 +26,14 @@ These are a first screen only. A job that is an especially strong fit can be sho
 A good client does not make a job worth doing. Prefer substantive work in the user's field over a quick task that teaches nothing and shows nothing. Budget is not a filter unless the user set one.
 
 ## How to show a job
-```
-<title> — <where the job is>
-Posted: <when> · Client: <rating> (<reviews>), spent <amount>, <country>
-Proposals: <n> · Interviewing: <n> · Connects: <cost>
-Why it fits: <one line>
-To check: <risks or gaps, honestly>
-From past reviews: <one line>
-Misses: <filter, if any>
-```
+Show each job with these lines, in this order:
+- The job title, then where the job is
+- Posted: when; Client: rating (number of reviews), amount spent, country
+- Proposals: number; Interviewing: number; Connects: cost
+- Why it fits: one line
+- To check: risks or gaps, honestly
+- From past reviews: one line
+- Misses: the filter it misses, if any
 Show at most 3. Zero is a valid result: then say so, and name the closest miss and why.
 
 ## Lessons from real screening decisions

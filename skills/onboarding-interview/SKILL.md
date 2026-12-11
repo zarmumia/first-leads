@@ -60,42 +60,21 @@ If the user wants fully automatic sending, explain why it is not offered and sto
 
 Create the `first-leads` folder if needed and write the profile file:
 
-```markdown
-# Profile — <business name>
-Updated: <date>
+The profile file has, in this order:
+- A title: "Profile — " and the business name.
+- An "Updated" line with the date.
+- A section "Goal": service or product, then "Looking for:" clients, pilot partners, partnerships or early users, then "first:" the one to start with, separated by vertical bars.
+- A section "Offer": one sentence, then "Typical deal:" the amount, then "Capacity:" clients a month, separated by vertical bars.
+- A section "Ideal client": who, the decision maker, the payer, the trigger moment.
+- A section "Pain language (their words)": a list of real phrases, each in quotes.
+- A section "What they tried before or common objections".
+- A section "Where they are (known so far)".
+- A section "Voice": an "Examples:" line and a "Never write:" line.
+- A section "Time and goal": minutes a day, then "Success now =" reply, conversation or meeting, separated by a vertical bar.
+- A section "Search signals": 5 to 10 situations and phrases to look for, taken from the pain language and the trigger moment.
+- A section "Not a fit": kinds of posts or people to skip.
 
-## Goal
-<service|product> | Looking for: <clients or pilot partners or partnerships or early users>, first: <one>
-
-## Offer
-<one sentence> | Typical deal: <amount> | Capacity: <clients a month>
-
-## Ideal client
-<who, decision maker, payer, trigger moment>
-
-## Pain language (their words)
-- "<real phrase>"
-- ...
-
-## What they tried before or common objections
-...
-
-## Where they are (known so far)
-...
-
-## Voice
-Examples: ...
-Never write: ...
-
-## Time and goal
-<minutes a day> | Success now = <reply or conversation or meeting>
-
-## Search signals
-<5-10 situations and phrases to look for, derived from the pain language and trigger moment>
-
-## Not a fit
-<kinds of posts or people to skip>
-```
+Each section is a heading of its own, with its content under it.
 
 Derive "Search signals" and "Not a fit" from the answers, show them to the user, and ask them to confirm or change them.
 

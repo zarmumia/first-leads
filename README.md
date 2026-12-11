@@ -4,7 +4,7 @@ A step-by-step coach that helps freelancers and very young businesses get their 
 
 Instead of spending thousands on a campaign that may not work, you get a direction, a start, real contact with potential clients, and a clear picture of your audience. It takes about 15–20 minutes a day.
 
-By Zarmumia — https://zarmumia.co.il/en/
+By Zarmumia.
 
 The method was built in practice, to get past these exact problems, and it brought paying retainers from more than one channel, from people with no prior acquaintance. That is also its principle: spread the risk. Never depend on a single platform.
 
@@ -29,7 +29,7 @@ On LinkedIn and Upwork it looks for client work (projects, retainers, freelance 
 ## What you need
 
 - A Claude plan that includes Cowork, and the Claude in Chrome extension (so it can read the pages you are logged in to).
-- A folder for your First Leads files: your profile, your channels, and your lead log (`leads-log.csv`, opens in Excel or Google Sheets).
+- A folder for your First Leads files: your profile, your channels, and your lead log (a CSV file that opens in Excel or Google Sheets).
 
 ## Getting started
 
@@ -44,16 +44,16 @@ Say: **"Start First Leads"**.
 ## What it reads, stores and sends
 
 - **Reads:** only pages you are logged in to and choose (your Facebook groups, LinkedIn searches, Upwork searches, forums), through the Claude in Chrome extension, only while you are there and ask for a session, one page at a time, at a human pace, about 10 pages per channel per session. It never scans in the background or on a schedule, and you can always open a page yourself and say "check this page". It does not open members' profiles or collect contact details.
-- **Stores:** plain files in a folder you choose on your computer: `profile.md`, `channels.md`, `leads-log.csv`, `progress.md`, and your landing page. Nothing else.
+- **Stores:** plain files in a folder you choose on your computer: your profile, your channels, your lead log, your progress notes, and your landing page. Nothing else.
 - **Sends:** nothing. It never posts, comments, messages, connects, applies or submits. It has no servers, no tracking and no connections to other services. You send every message yourself.
 
 ## Privacy
 
-Your data stays in your files and your Claude account. Zarmumia receives nothing. The lead log stores no names, emails or phone numbers: only a link to the post or job, where it was, and a short summary of what was asked. Delete the folder to delete everything.
+Your data stays in your files and your Claude account. Zarmumia receives nothing. The lead log stores no names, emails or phone numbers: only where the post or job is, where it was, and a short summary of what was asked. Delete the folder to delete everything.
 
 ## Support
 
-Questions and feedback: info@zarmumia.co.il · https://zarmumia.co.il/en/
+Questions and feedback: through the support page on the listing.
 
 ## Skills
 
@@ -69,4 +69,4 @@ Questions and feedback: info@zarmumia.co.il · https://zarmumia.co.il/en/
 
 ## License
 
-All rights reserved, © 2026 Zarmumia. For your own personal or internal business use only. Do not share, resell or redistribute. See `LICENSE`.
+All rights reserved, © 2026 Zarmumia. For your own personal or internal business use only. Do not share, resell or redistribute. See the license file.

@@ -27,24 +27,13 @@ Read the platform-rules reference of the first-leads skill first.
 
 ## Write the channels file
 
-```markdown
-# Channels
-Updated: <date>
-
-## Facebook groups
-| Group | Where it is | Why it fits | Activity | Rules to remember | Rules read on |
-
-## LinkedIn searches
-| Search | What it finds |
-
-## Upwork searches
-| Search | Filters |
-
-## Forums or communities
-| Place | Where it is | Rules |
-
-## Parked (try later)
-...
-```
+The channels file has, in this order:
+- A title: "Channels".
+- An "Updated" line with the date.
+- A section "Facebook groups": a table with the columns Group, Where it is, Why it fits, Activity, Rules to remember, Rules read on.
+- A section "LinkedIn searches": a table with the columns Search, What it finds.
+- A section "Upwork searches": a table with the columns Search, Filters.
+- A section "Forums or communities": a table with the columns Place, Where it is, Rules.
+- A section "Parked (try later)": places to try later.
 
 Update the progress file (stage 2 done). Tell the user the next step: making sure their profiles are ready for the people who will check them (get-ready skill), then the daily routine of about 15–20 minutes a day.
